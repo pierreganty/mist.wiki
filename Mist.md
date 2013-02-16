@@ -133,7 +133,7 @@ variable _x_.
 <a name="ulinks">&nbsp;</a>
 # Useful Links
 
-* If you are interested in computing the coverability set see [CSC]http://www.ulb.ac.be/di/verif/tools.html).
+* If you are interested in computing the coverability set see [CSC](http://www.ulb.ac.be/di/verif/tools.html).
 * [BFC](http://www.cprover.org/bfc/) checker, developed in Oxford.
 * [Petrucchio](http://petruchio.informatik.uni-oldenburg.de/) checker, developped jointly in Oldenburg and Kaiserslautern.
 
