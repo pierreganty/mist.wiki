@@ -133,9 +133,9 @@ variable _x_.
 <a name="ulinks">&nbsp;</a>
 # Useful Links
 
-* If you are interested in computing the coverability set see [CSC](http://www.ulb.ac.be/di/verif/tools.html).
-* [BFC](http://www.cprover.org/bfc/) checker, developed in Oxford.
-* [Petrucchio](http://petruchio.informatik.uni-oldenburg.de/) checker, developped jointly in Oldenburg and Kaiserslautern.
+* [CSC](http://www.ulb.ac.be/di/verif/tools.html), besides including a coverability checker, it computes the coverability set. 
+* [BFC](http://www.cprover.org/bfc/) coverability checker, developed in Oxford.
+* [Petrucchio](http://petruchio.informatik.uni-oldenburg.de/) coverability checker, developped jointly in Oldenburg and Kaiserslautern.
 
 <a name="contribs">&nbsp;</a>
 # Contributors
