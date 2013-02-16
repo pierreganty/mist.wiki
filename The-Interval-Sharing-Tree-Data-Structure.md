@@ -4,37 +4,21 @@
 <div style="text-align: justify;">The IST library is a C library that
 provides a set of functions together with the IST data structure to
 manipulate interval constraints (i.e. contraints of the form 
+ <pre>a <= x <= b</pre> where `a` is a natural number and `b` is a natural number of +infinity
 
-![ ](http://software.imdea.org/~pierreganty/IST_files/img1.png)
-
-<!--<img style="border: 0px solid ; width: 64px; height: 32px;" src="IST_files/img1.png" alt="$ x \in [a,b]$" title="" align="middle">-->
-where 
-
-![](http://software.imdea.org/~pierreganty/IST_files/img2.png)
-
-<!--<img style="border: 0px solid ; width: 150px; height: 32px;" src="IST_files/img2.png" alt="$ a \in \mathbb{N}, b \in \mathbb{N}\cup \{ +\infty \}$" title="" align="middle">-->
 in a multi-dimensional space.&nbsp;  More precisely, the sets that can
 be represented by IST are the sets that can be defined by formulas
-constructed from the following grammar<br>
+constructed from the following grammar
 
-![](http://software.imdea.org/~pierreganty/IST_files/img3.png)
+    phi := x in [a,b] | phi /\ phi | not(phi)
 
-<!-- <img style="border: 0px solid ; width: 164px; height: 32px;" src="IST_files/img3.png" alt="$\displaystyle \phi := x \in [a,b] \vert \phi \wedge \phi \vert \neg \phi
-$" title="" align="middle">-->
-where boolean connectors have the usual semantics. <br>
-IST is an extension of the CST (<span style="font-style: italic;">Covering
-Sharing Trees</span>) [DR00,DRV04] data structure based on the <span
-style="font-style: italic;">Sharing Tree</span> data structure [Zam97]. CST
+where boolean connectors have the usual semantics.
+IST is an extension of the CST _Covering
+Sharing Trees_) [DR00,DRV04] data structure based on the _Sharing Tree_ data structure [Zam97]. CST
 allows to represent the sets that can be defined by formulas constructed
-from the following grammar<br>
+from the following grammar
 
-![](http://software.imdea.org/~pierreganty/IST_files/img4.png)
-![](http://software.imdea.org/~pierreganty/IST_files/img3.png)
-![](http://software.imdea.org/~pierreganty/IST_files/img2.png)
-![](http://software.imdea.org/~pierreganty/IST_files/img1.png)
-
-<div align="center"> <img style="border: 0px solid ; width: 202px; height: 32px;" src="IST_files/img4.png" alt="$\displaystyle \phi := x \in [a,+\infty] \vert \phi \wedge \phi \vert \phi \vee \phi
-$" title="" align="middle"> </div>
+     phi := x in [a,+infty] | phi /\ phi | phi \/ phi
 
 Additionally to the traditional operations on sets [GMD+07,Gan02], some useful
 operations for the verification of discrete systems have been implemented
@@ -44,7 +28,6 @@ abstractions of multi-threaded Java programs. The verification problem that is
 solved using the library is the coverability problem (a mild form of the
 reachability problem). We developed some coverability checking tools. More
 information is given in the section about coverability checkers.
-
 
 
 ## References
