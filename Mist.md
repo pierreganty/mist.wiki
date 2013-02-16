@@ -2,13 +2,11 @@
 Coverability Checkers included in mist
 =======
 
-On the top of the IST library we have implemented several tools to decide the
-coverability problem for Petri net and monotonic extensions of the model. The
-coverability problem is a weaker version of reachability problem. Those tools
+The coverability checkers
 implements forward/backward search of the state space using a symbolic data
-structure (the IST library). On top of that, efficient techniques have been
-implemented to tackle the state explosion problem. Those includes
-abstraction-refinement techniques [GGVanbR09,GVanbR09] or efficient traversal
+structure ([[The-Interval-Sharing-Tree-Data-Structure]]). 
+The techniques implemented in the various checkers include
+abstraction-refinement techniques [GGVanbR09,GVanbR09], efficient traversal
 techniques of the state space [DRV01]. The coverability problem is solved on
 the Petri net model [DRV01,GGVanbR09,GVanbR09] and on an extension called
 Multi-Transfers Net (MTN for short) [DRV02]. Petri nets are useful to model a
