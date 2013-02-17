@@ -23,11 +23,11 @@ algorithm always terminates.  The algorithm also handles the case when the
 target set of states is not upward closed or when the guards of the transitions
 are not upward closed. However termination is not guaranteed anymore.  A
 detailed description of the algorithm is given in [Gan02,Van03].
-* `ic4pn` **(reference to cite [GMD+07,GVanbR09])**: for Petri nets only, abstraction refinement algorithm that combines
+* `ic4pn` **(references to cite [GMD+07,GVanbR09])**: for Petri nets only, abstraction refinement algorithm that combines
 forward and backward state space traversal.  The abstraction used in there
 tries to minimize the dimensionality of the underlying Petri net as described
 in [GVanbR09].
-* `tsi` **(reference to cite [GMD+07,GGVanbR09])**: for Petri nets only, abstraction refinement algorithm that combines
+* `tsi` **(references to cite [GMD+07,GGVanbR09])**: for Petri nets only, abstraction refinement algorithm that combines
 forward and backward state space traversal.  The abstraction tries to minimize
 the number of predicate used for each place in the Petri net as described in
 [GGVanbR09].
