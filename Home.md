@@ -1,3 +1,16 @@
+<table
+  <!-- Must use this literal link syntax to satisfy Safari. (code stolen from contiki wiki)-->
+  <tr>
+    <td>[Checker](#covchk)</td><td>Coverability Checkers in Mist</td>
+  </tr><tr>
+    <td>[Input Format](#spec)</td><td>Syntax of the Input Format</td>
+  </tr><tr>
+    <td>[Useful Links](#ulinks)</td><td>Links of interests</td>
+  </tr><tr>
+    <td>[Contributors](#contribs)</td><td>Contributors of the project</td>
+  </tr>
+</table>
+
 <a name="covchk">&nbsp;</a>
 Coverability Checkers included in mist
 =======
