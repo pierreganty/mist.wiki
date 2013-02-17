@@ -130,8 +130,8 @@ e.g. _x' = y+-2_ is abbreviated to _x'=y-2_
 * in production rule invariant_atom _x=c_ expresses that, in the equation specifying the invariant, _c_ is the coefficient of
 variable _x_.
 
-<a name="ulinks">&nbsp;</a>
-# Useful Links
+<a name="otools">&nbsp;</a>
+# Related tools
 
 * [CSC](http://www.ulb.ac.be/di/verif/tools.html), besides including a coverability checker, it computes the coverability set. 
 * [BFC](http://www.cprover.org/bfc/) coverability checker, developed in Oxford.
