@@ -1,5 +1,5 @@
 * [[Home]]
-* [Checker](/pierreganty/mist/wiki#covchk) 
+* [Checker](#covchk) 
 * [Input Format](#spec) 
-* [Useful Links](/pierreganty/mist/wiki#ulinks) 
-* [Contributors](/pierreganty/mist/wiki#contribs)
+* [Useful Links](#ulinks) 
+* [Contributors](#contribs)
