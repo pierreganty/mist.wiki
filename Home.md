@@ -17,24 +17,24 @@ abstraction but model precisely the synchronization primitive between threads (n
 notifyall primitives).
 
 There are four different coverability checkers based on various techniques.
-* backward <b>(references to cite [GMD+07,DRV02])</b>: for Petri nets and MTN, backward state space search from the target
+* `backward` **(references to cite [GMD+07,DRV02])**: for Petri nets and MTN, backward state space search from the target
 states, uses places invariant to prune the search.  In the above context the
 algorithm always terminates.  The algorithm also handles the case when the
 target set of states is not upward closed or when the guards of the transitions
 are not upward closed. However termination is not guaranteed anymore.  A
 detailed description of the algorithm is given in [Gan02,Van03].
-* ic4pn <b>(reference to cite [GMD+07,GVanbR09])</b>: for Petri nets only, abstraction refinement algorithm that combines
+* `ic4pn` **(reference to cite [GMD+07,GVanbR09])**: for Petri nets only, abstraction refinement algorithm that combines
 forward and backward state space traversal.  The abstraction used in there
 tries to minimize the dimensionality of the underlying Petri net as described
 in [GVanbR09].
-* tsi <b>(reference to cite [GMD+07,GGVanbR09])</b>: for Petri nets only, abstraction refinement algorithm that combines
+* `tsi` **(reference to cite [GMD+07,GGVanbR09])**: for Petri nets only, abstraction refinement algorithm that combines
 forward and backward state space traversal.  The abstraction tries to minimize
 the number of predicate used for each place in the Petri net as described in
 [GGVanbR09].
-* eec <b>(references to cite [GMD+07,GRVanb06])</b>: <font color="red">for Petri nets only</font>, abstraction refinement algorithm that combines
+* `eec` **(references to cite [GMD+07,GRVanb06])**: <font color="red">for Petri nets only</font>, abstraction refinement algorithm that combines
 forward state space traversal with predicate enumeration.  The abstraction tries to minimize
 the number of predicate used for each place in the Petri net as described in
-[GRVanb06]. More details <a href="http://www.ulb.ac.be/di/ssd/ggeeraer/eec/">here</a>.
+[GRVanb06]. More details [here](http://www.ulb.ac.be/di/ssd/ggeeraer/eec/).
 
 <font color="red"><b>Warning !</b> Do <b>not</b> run the EEC
 implementation of the mist tool on the examples that are not Petri
