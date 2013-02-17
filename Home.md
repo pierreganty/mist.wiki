@@ -4,7 +4,7 @@ Coverability Checkers included in mist
 
 The coverability checkers
 implements forward/backward search of the state space using a symbolic data
-structure ([[The-Interval-Sharing-Tree-Data-Structure]]). 
+structure called [[Interval Sharing Tree|The-Interval-Sharing-Tree-Data-Structure]]. 
 The techniques implemented in the various checkers include
 abstraction-refinement techniques [GGVanbR09,GVanbR09], efficient traversal
 techniques of the state space [DRV01]. The coverability problem is solved on
