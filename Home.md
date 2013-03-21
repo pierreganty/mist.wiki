@@ -36,45 +36,45 @@ forward state space traversal with predicate enumeration.  The abstraction tries
 the number of predicate used for each place in the Petri net as described in
 [GRVanb06]. More details [here](http://www.ulb.ac.be/di/ssd/ggeeraer/eec/).
 
-<font color="red"><b>Warning !</b> Do <b>not</b> run the EEC
+<font color="red">**Warning !** Do **not** run the EEC
 implementation of the mist tool on the examples that are not Petri
 nets (i.e. Petri nets with transfers or broadcast protocols...), since
-the tool <b>will not</b> detect that your source file is not
-adequate, <b>will not</b> produce any warning, and <b>will</b> produce
+the tool **will not** detect that your source file is not
+adequate, **will not** produce any warning, and **will** produce
 incorrect results !!</font>
 
 ## References
 
-[GGVanbR09] Pierre Ganty, Gilles Geeraerts, Jean-Fran&ccedil;ois Raskin and Laurent Van Begin.
-_M&eacute;thodes algorithmiques pour l'analyse des r&eacute;seaux de Petri._
+[GGVanbR09] Pierre Ganty, Gilles Geeraerts, Jean-François Raskin and Laurent Van Begin.
+_Méthodes algorithmiques pour l'analyse des réseaux de Petri._
 Journal of Techniques et Sciences Informatiques 28, 2009.
 
-[GVanbR09] Pierre Ganty, Jean-Fran&ccedil;ois Raskin and Laurent Van Begin.
+[GVanbR09] Pierre Ganty, Jean-François Raskin and Laurent Van Begin.
 _From Many Places to Few: Automatic Abstraction Refinement for Petri Nets_.
 Invited  extended version. Fundamenta Informaticae 88 (3), 275--305, 2008.
 
-[GMD+07] Pierre Ganty, C&eacute;dric Meuter, Giorgio Delzanno, Gabriel Kalyon, Jean-Fran&ccedil;ois Raskin, Laurent Van Begin. _Symbolic Data Structure for sets of k-uples_.
-Technical Report 570, Universit&eacute; Libre de Bruxelles,  2007.
+[GMD+07] Pierre Ganty, Cédric Meuter, Giorgio Delzanno, Gabriel Kalyon, Jean-François Raskin, Laurent Van Begin. _Symbolic Data Structure for sets of k-uples_.
+Technical Report 570, Université Libre de Bruxelles,  2007.
 
 [GRVanb06] 
-Gilles Geeraerts and Jean-Fran&ccedil;ois Raskin and Laurent Van Begin. 
+Gilles Geeraerts and Jean-François Raskin and Laurent Van Begin. 
 _Expand, Enlarge and Check: new algorithms for the coverability problem of WSTS_.
 In the Journal of Computer and System Sciences, 72 (1), pages 180--203, 2006.
 
 [Van03] Laurent Van Begin. _Efficient
 Verification of Counting Abstractions for Parametric systems_.
-Ph.D. Thesis, Universit&eacute; Libre de Bruxelles, Bruxelles, Belgium, 2003.
+Ph.D. Thesis, Université Libre de Bruxelles, Bruxelles, Belgium, 2003.
 
-[DRV02] Giorgio Delzanno, Jean-Fran&ccedil;ois Raskin and Laurent Van
+[DRV02] Giorgio Delzanno, Jean-François Raskin and Laurent Van
 Begin. _Towards the Automated
 Verification of Multithreaded Java Programs_. In the proceedings of
 the 8th International Conference on Tools and Algorithms for
 Construction and Analysis of Systems (TACAS'02), Lecture Notes in
 Computer Science 2280, pages 173--187, Springer, 2002.
 
-[DRV01] Giorgio Delzanno, Jean-Fran&ccedil;ois Raskin and Laurent Van
+[DRV01] Giorgio Delzanno, Jean-François Raskin and Laurent Van
 Begin. _Attacking Symbolic State
-Explosion_. In the proceedings of&nbsp; the 13th International
+Explosion_. In the proceedings of the 13th International
 Conference on Computer-aided Verification (CAV'01), Lecture Notes in
 Computer Science 2102, pages 298--310, Springer, 2001.
 
@@ -145,4 +145,4 @@ The people behind the Interval Sharing Tree library and Mist are:
 * [Pierre Ganty](http://software.imdea.org/people/pierre.ganty/index.html)
 * [Laurent Van Begin](http://www.ulb.ac.be/di/ssd/lvbegin/)
 * [Giorgio Delzanno](http://www.disi.unige.it/person/DelzannoG/)
-* [Jean-Fran&ccedil;ois Raskin](http://www.ulb.ac.be/di/ssd/jfr/)
+* [Jean-François Raskin](http://www.ulb.ac.be/di/ssd/jfr/)
