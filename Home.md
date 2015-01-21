@@ -136,7 +136,7 @@ variable _x_.
 * [CSC](http://www.ulb.ac.be/di/verif/tools.html), besides including a coverability checker, it computes the coverability set. 
 * [BFC](http://www.cprover.org/bfc/) coverability checker, developed in Oxford.
 * [Petrucchio](http://petruchio.informatik.uni-oldenburg.de/) coverability checker, developed jointly in Oldenburg and Kaiserslautern.
-* [Safari](http://verify.inf.usi.ch/safari.html) a model checker designed to prove safety properties of imperative programs with arrays, developed by Francesco Alberti, with contributions from Roberto Bruttomesso.
+* [Safari](http://verify.inf.usi.ch/content/safari) a model checker designed to prove safety properties of imperative programs with arrays, developed by Francesco Alberti, with contributions from Roberto Bruttomesso.
 
 <a name="contribs">&nbsp;</a>
 # Contributors
