@@ -36,13 +36,6 @@ forward state space traversal with predicate enumeration.  The abstraction tries
 the number of predicate used for each place in the Petri net as described in
 [GRVanb06]. More details [here](http://www.ulb.ac.be/di/ssd/ggeeraer/eec/).
 
-<font color="red">**Warning !** Do **not** run the EEC
-implementation of the mist tool on the examples that are not Petri
-nets (i.e. Petri nets with transfers or broadcast protocols...), since
-the tool **will not** detect that your source file is not
-adequate, **will not** produce any warning, and **will** produce
-incorrect results !!</font>
-
 ## References
 
 [GGVanbR09] Pierre Ganty, Gilles Geeraerts, Jean-François Raskin and Laurent Van Begin.
