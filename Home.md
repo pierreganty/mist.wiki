@@ -140,7 +140,8 @@ variable _x_.
 * [Pedro Valero](https://github.com/pevalme) provided the regression and benchmarking infrastructure and the plotting infrastructure 
 * [Anthony Piron] contributed some of the parsing and error handling code
 
+<a name="acks">&nbsp;</a>
 # Acknowledgements
 
 Maintenance over the years and recent code contributions to Mist were made possible by the financial support
-of the IMDEA Software Institute ![IMDEA Software Institute](http://software.imdea.org/img/logo.png)
+of the IMDEA Software Institute.
