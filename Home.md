@@ -1,3 +1,4 @@
+![IMDEA Software Institute](http://software.imdea.org/img/logo.png)
 <a name="covchk">&nbsp;</a>
 Coverability Checkers included in mist
 =======
@@ -132,10 +133,14 @@ variable _x_.
 * [Safari](http://verify.inf.usi.ch/content/safari) a model checker designed to prove safety properties of imperative programs with arrays, developed by Francesco Alberti, with contributions from Roberto Bruttomesso.
 
 <a name="contribs">&nbsp;</a>
-# Contributors
+# Code Contributors
 
-The people behind the Interval Sharing Tree library and Mist are:
-* [Pierre Ganty](http://software.imdea.org/people/pierre.ganty/index.html)
-* [Laurent Van Begin](http://www.ulb.ac.be/di/ssd/lvbegin/)
-* [Giorgio Delzanno](http://www.disi.unige.it/person/DelzannoG/)
-* [Jean-François Raskin](http://www.ulb.ac.be/di/ssd/jfr/)
+* [Pierre Ganty](http://software.imdea.org/~pierreganty/) is the main author, maintainer.
+* [Laurent Van Begin](http://www.ulb.ac.be/di/ssd/lvbegin/) provided a first version of the code in `Pascal` which was then rewritten to `C`
+* [Pedro Valero](https://github.com/pevalme) provided the regression and benchmarking infrastructure and the plotting infrastructure 
+* [Anthony Piron] contributed some of the parsing and error handling code
+
+# Acknowledgements
+
+Maintenance over the years and recent code contributions to Mist were made possible by the financial support
+of the IMDEA Software Institute ![IMDEA Software Institute](http://software.imdea.org/img/logo.png)
