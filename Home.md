@@ -138,7 +138,7 @@ variable _x_.
 * [Pierre Ganty](http://software.imdea.org/~pierreganty/) is the main author, maintainer.
 * [Laurent Van Begin](http://www.ulb.ac.be/di/ssd/lvbegin/) provided a first version of the code in `Pascal` which was then rewritten to `C`
 * [Pedro Valero](https://github.com/pevalme) provided the regression and benchmarking infrastructure and the plotting infrastructure 
-* [Anthony Piron] contributed some of the parsing and error handling code
+* [Anthony Piron]() contributed some of the parsing and error handling code
 
 <a name="acks">&nbsp;</a>
 # Acknowledgements
