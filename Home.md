@@ -1,5 +1,5 @@
 ![IMDEA Software Institute](http://software.imdea.org/img/logo.png)
-<a name="covchk">&nbsp;</a>
+
 Coverability Checkers included in mist
 =======
 
@@ -73,7 +73,7 @@ Conference on Computer-aided Verification (CAV'01), Lecture Notes in
 Computer Science 2102, pages 298--310, Springer, 2001.
 
 
-<a name="spec">&nbsp;</a> 
+
 # Input format of mist
 
 <pre><font color="#000000"># comments
@@ -124,7 +124,7 @@ e.g. _x' = y+-2_ is abbreviated to _x'=y-2_
 * in production rule invariant_atom _x=c_ expresses that, in the equation specifying the invariant, _c_ is the coefficient of
 variable _x_.
 
-<a name="otools">&nbsp;</a>
+
 # Related tools
 
 * [CSC](http://www.ulb.ac.be/di/verif/tools.html), besides including a coverability checker, it computes the coverability set. 
@@ -132,7 +132,7 @@ variable _x_.
 * [Petrucchio](http://petruchio.informatik.uni-oldenburg.de/) coverability checker, developed jointly in Oldenburg and Kaiserslautern.
 * [Safari](http://verify.inf.usi.ch/content/safari) a model checker designed to prove safety properties of imperative programs with arrays, developed by Francesco Alberti, with contributions from Roberto Bruttomesso.
 
-<a name="contribs">&nbsp;</a>
+
 # Code Contributors
 
 * [Pierre Ganty](http://software.imdea.org/~pierreganty/) is the main author, maintainer.
@@ -140,7 +140,7 @@ variable _x_.
 * [Pedro Valero](https://github.com/pevalme) provided the regression and benchmarking infrastructure and the plotting infrastructure 
 * [Anthony Piron](http://www.ulb.ac.be/di/ssd/apiron/) (dormant page) contributed some of the parsing and error handling code
 
-<a name="acks">&nbsp;</a>
+
 # Acknowledgements
 
 Maintenance over the years and recent code contributions to Mist were made possible by the financial support
